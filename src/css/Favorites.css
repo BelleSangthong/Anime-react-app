@@ -1,0 +1,89 @@
+.favorites {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.favorites h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.animes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.anime-item {
+  flex: 1 1 150px;
+  max-width: 200px;
+}
+
+.favorites-empy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+  text-align: center;
+}
+
+.favorites-empy h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.favorites-empy p {
+  font-size: 1rem;
+  color: #666;
+}
+
+@media (max-width: 640px) {
+  .favorites {
+    padding: 10px;
+  }
+
+  .favorites h2 {
+    font-size: 1.5rem;
+  }
+
+  .animes-grid {
+    flex-wrap: nowrap;
+    gap: 10px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+  }
+
+  .anime-item {
+    flex: 0 0 auto;
+    width: 120px;
+  }
+
+  .favorites-empy h2 {
+    font-size: 1.3rem;
+  }
+
+  .favorites-empy p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 1024px) { 
+  .favorites h2 {
+    font-size: 2.5rem;
+  }
+
+  .animes-grid {
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: flex-start;
+  }
+
+  .anime-item {
+    flex: 1 1 200px;
+  }
+}

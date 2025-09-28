@@ -1,0 +1,121 @@
+.anime-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+  max-width: 300px;
+  margin: 1rem;
+}
+
+.anime-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.anime-poster {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-top: 150%;
+  overflow: hidden;
+}
+
+.anime-poster img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.anime-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.anime-poster:hover .anime-overlay {
+  opacity: 1;
+}
+
+.favorite-btn {
+  padding: 0.5rem 1rem;
+  background-color: #ff5050;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.favorite-btn.active {
+  background-color: #50ff50;
+}
+
+.favorite-btn:hover {
+  background-color: #ff7f7f;
+}
+
+.anime-info {
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
+
+.anime-info h3 {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.anime-info p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  .anime-card {
+    max-width: 220px;
+  }
+
+  .anime-info h3 {
+    font-size: 1.2rem;
+  }
+
+  .anime-info p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 375px) {
+  .anime-card {
+    max-width: 90%;
+    margin: 0.5rem auto;
+  }
+
+  .anime-info h3 {
+    font-size: 1rem;
+  }
+
+  .anime-info p {
+    font-size: 0.8rem;
+  }
+
+  .favorite-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}
